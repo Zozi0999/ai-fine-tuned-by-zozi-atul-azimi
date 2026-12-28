@@ -1,0 +1,7 @@
+1. Salin semua file .onnx, tokenizer, config, dan resonant_brain_v2.bin ke app/src/main/assets/models/zoz_whisper_pro_id_en_int8/
+2. Salin ZozResonantBrain.kt ke package stt di proyek Android.
+3. Di ZozWhisperProEngine.kt:
+   - val brain = ZozResonantBrain.load(context)
+   - val audioSig = brain.computeAudioSig(encHidden, activeFrames)
+   - Di loop dekoder sebelum argmax: brain.applyResonantBoost(logits, audioSig, prevToken)
+   - Saat user mengoreksi transkrip: brain.learnFromSurprise(audioSig, correctedTokens)

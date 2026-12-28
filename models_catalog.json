@@ -1,0 +1,1040 @@
+{
+  "repository": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi",
+  "author": "Zozi Atul Azimi (Zozi0999)",
+  "release_tag": "v1.0.0",
+  "total_release_assets": 19,
+  "total_size_bytes": 5145392262,
+  "total_size_gb": 4.79,
+  "models": [
+    {
+      "id": "tts-andre-id",
+      "name": "ZOZ Andre ID (Male Neural TTS)",
+      "category": "Neural TTS (Bahasa Indonesia)",
+      "architecture": "Piper VITS ONNX (v1.5.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "id-ID"
+      ],
+      "personality": {
+        "id": "Tegas, tenang, dewasa, berwibawa, dan terpercaya—layaknya presenter berita profesional, mentor teknologi, atau asisten virtual pria yang sigap dan tidak berlebihan.",
+        "en": "Composed, confident, mature, and authoritative—like a news anchor, tech mentor, or dependable male virtual assistant."
+      },
+      "tone": {
+        "id": "Maskulin-informatif, artikulasi jelas, ritme seimbang (`length_scale: 1.0`), ekspresivitas natural (`noise_scale: 0.667`, `noise_w: 0.8`) tanpa terdengar kaku atau monoton.",
+        "en": "Masculine-informative, crisp articulation, balanced pace (length_scale 1.0), natural expressiveness without sounding robotic."
+      },
+      "use_cases": {
+        "id": [
+          "Voice assistant berbahasa Indonesia berkarakter pria dewasa",
+          "Narasi berita, ringkasan dokumen, dan pembacaan artikel teknis",
+          "Suara sistem notifikasi, navigasi, dan perangkat IoT/offline edge",
+          "Voice-over video edukasi, tutorial pemrograman, dan presentasi bisnis"
+        ],
+        "en": [
+          "Indonesian male virtual voice assistant",
+          "News narration, document readers, and technical tutorials",
+          "Offline system alerts, navigation, and IoT edge voice output"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (id)",
+        "piper_version": "1.5.0",
+        "noise_scale": 0.667,
+        "length_scale": 1.0,
+        "noise_w": 0.8,
+        "hop_length": 256,
+        "onnx_file": "model.onnx (60.57 MB)"
+      },
+      "config_files": [
+        "configs/tts-andre-id/model.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "tts-andre.zip",
+        "size_bytes": 58403475,
+        "size_mb": 55.7,
+        "sha256": "4c97379b4361433650089f60426520a13a95dcdb46cbc2a254ed2646f6456301",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/tts-andre.zip"
+      }
+    },
+    {
+      "id": "zoz-abigail-id-v1",
+      "name": "ZOZ Abigail ID v1 (Female Conversational TTS)",
+      "category": "Neural TTS (Bahasa Indonesia)",
+      "architecture": "Piper VITS ONNX (v1.3.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "id-ID"
+      ],
+      "personality": {
+        "id": "Hangat, ramah, bersahabat, dan komunikatif—seperti rekan kerja atau customer service yang menyambut dengan senyum dan membuat lawan bicara merasa nyaman.",
+        "en": "Warm, approachable, friendly, and conversational—like a welcoming colleague or helpful customer assistant."
+      },
+      "tone": {
+        "id": "Wanita natural & ekspresif, intonasi hidup dan dinamis (`noise_scale: 0.667`, `length_scale: 1.0`, `noise_w: 0.8`), sangat cocok untuk percakapan dua arah sehari-hari.",
+        "en": "Natural, lively female voice with dynamic conversational cadence."
+      },
+      "use_cases": {
+        "id": [
+          "Chatbot suara interaktif dan asisten harian pribadi",
+          "Layanan pelanggan otomatis (IVR) dan resepsionis AI",
+          "Dialog interaktif aplikasi mobile, web, dan e-learning",
+          "Pembaca pesan notifikasi dan pengingat jadwal"
+        ],
+        "en": [
+          "Interactive voice chatbots and personal assistants",
+          "Automated customer service (IVR) and AI receptionists",
+          "Conversational mobile/web apps and e-learning"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (id_ID)",
+        "piper_version": "1.3.0",
+        "dataset": "zoz_abigail_id",
+        "noise_scale": 0.667,
+        "length_scale": 1.0,
+        "noise_w": 0.8,
+        "onnx_file": "zoz_abigail_id.onnx (60.57 MB)"
+      },
+      "config_files": [
+        "configs/zoz-abigail-id-v1/zoz_abigail_id.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_abigail_id_model.zip",
+        "size_bytes": 58416742,
+        "size_mb": 55.71,
+        "sha256": "cb8fcdb0f2a18ee591e0b85162420bbe96d35ba988c5cb413ebd95dc475e21f0",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_abigail_id_model.zip"
+      }
+    },
+    {
+      "id": "zoz-abigail-id-v3",
+      "name": "ZOZ Abigail ID v3 (Refined Storytelling TTS)",
+      "category": "Neural TTS (Bahasa Indonesia)",
+      "architecture": "Piper VITS ONNX (v1.3.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "id-ID"
+      ],
+      "personality": {
+        "id": "Lebih matang, lembut, elegan, dan menenangkan dibandingkan v1—seperti narator audiobook profesional yang sabar, halus, dan menjaga ketenangan pendengar.",
+        "en": "More mature, gentle, refined, and poised than v1—like a poised audiobook narrator."
+      },
+      "tone": {
+        "id": "Halus, bersih, dan sangat stabil (`noise_scale: 0.5` yang lebih rendah mengurangi artefak acak), dengan tempo sedikit diperlambat (`length_scale: 1.02`) dan variasi durasi terkontrol (`noise_w: 0.75`).",
+        "en": "Smooth, clean, stable delivery (lower noise_scale 0.5) with a slightly unhurried pace (length_scale 1.02) and controlled cadence (noise_w 0.75)."
+      },
+      "use_cases": {
+        "id": [
+          "Narasi audiobook, cerpen, dan podcast berbahasa Indonesia",
+          "Pembacaan materi pembelajaran dan artikel panjang tanpa melelahkan telinga",
+          "Voice-over profil perusahaan, dokumenter ringan, dan presentasi elegan",
+          "Asisten AI bergaya tenang untuk aplikasi produktivitas & kesehatan mental"
+        ],
+        "en": [
+          "Indonesian audiobooks, storytelling, and long-form narration",
+          "Extended educational content without listener fatigue",
+          "Corporate narration and calm productivity/wellness assistants"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (id_ID)",
+        "piper_version": "1.3.0",
+        "dataset": "zoz_abigail_id_v3",
+        "noise_scale": 0.5,
+        "length_scale": 1.02,
+        "noise_w": 0.75,
+        "onnx_file": "zoz_abigail_id.onnx (60.57 MB)"
+      },
+      "config_files": [
+        "configs/zoz-abigail-id-v3/zoz_abigail_id.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_abigail_id_v3_model.zip",
+        "size_bytes": 58416635,
+        "size_mb": 55.71,
+        "sha256": "0f7ff2d5cd392ec8168eda7b371a5b0963d8427af11b5f0cc74068b7f1da16ee",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_abigail_id_v3_model.zip"
+      }
+    },
+    {
+      "id": "zoz-dea-id",
+      "name": "ZOZ Dea ID (Calm & Ultra-Clear Female TTS)",
+      "category": "Neural TTS (Bahasa Indonesia)",
+      "architecture": "Piper VITS ONNX (v1.3.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "id-ID"
+      ],
+      "personality": {
+        "id": "Kalem, sopan, sabar, dan penuh empati—seperti tutor privat atau pemandu meditasi/edukasi yang menjelaskan langkah demi langkah dengan sangat tenang.",
+        "en": "Calm, polite, patient, and empathetic—like a private tutor or gentle educational guide."
+      },
+      "tone": {
+        "id": "Sangat lembut, bersih, dan paling terkontrol di seluruh lini TTS Indonesia (`noise_scale: 0.4`, paling rendah), tempo santai dan jelas (`length_scale: 1.03`, `noise_w: 0.75`) sehingga setiap suku kata terdengar jernih.",
+        "en": "Ultra-smooth, crystal-clear, and tightly controlled prosody (lowest noise_scale 0.4, relaxed length_scale 1.03) for effortless comprehension."
+      },
+      "use_cases": {
+        "id": [
+          "Pembacaan buku teks, modul belajar, dan penjelasan konseptual",
+          "Aksesibilitas (screen reader) bagi pengguna yang membutuhkan artikulasi lambat & jelas",
+          "Pemandu suara formal, pengumuman publik, dan instruksi langkah demi langkah",
+          "Narasi konten relaksasi, pengantar tidur, atau pendamping fokus belajar"
+        ],
+        "en": [
+          "Textbooks, study modules, and step-by-step explanations",
+          "Accessibility screen readers requiring crisp, measured pacing",
+          "Formal voice guidance and relaxation/focus narration"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (id_ID)",
+        "piper_version": "1.3.0",
+        "dataset": "zoz_dea_id",
+        "noise_scale": 0.4,
+        "length_scale": 1.03,
+        "noise_w": 0.75,
+        "onnx_file": "zoz_dea_id.onnx (60.57 MB)"
+      },
+      "config_files": [
+        "configs/zoz-dea-id/zoz_dea_id.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_dea_id_model.zip",
+        "size_bytes": 58410374,
+        "size_mb": 55.7,
+        "sha256": "6acb4e416ef9d889d41c646cd684dad8609db5736dd2c6b58a9a6020dbb70c33",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_dea_id_model.zip"
+      }
+    },
+    {
+      "id": "zoz-imut-id-bundle",
+      "name": "ZOZ Imut ID Bundle (Sherpa-ONNX Ready Playful TTS)",
+      "category": "Neural TTS (Bahasa Indonesia)",
+      "architecture": "Piper VITS ONNX + Sherpa-ONNX Tokens (v1.3.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "id-ID"
+      ],
+      "personality": {
+        "id": "Ceria, menggemaskan, ringan, dan bersahabat—seperti teman sebaya yang antusias dan menyenangkan, siap langsung ditanam di aplikasi mobile Android/iOS.",
+        "en": "Cheerful, cute, lighthearted, and mobile-ready—like an upbeat friend packaged directly for on-device Sherpa-ONNX apps."
+      },
+      "tone": {
+        "id": "Imut, cerah, dan lincah dengan gaya penyampaian bersih bergaya pembacaan modern (`dataset: news_tts`, `noise_scale: 0.667`, `length_scale: 1.0`, `noise_w: 0.8`), dilengkapi `tokens.txt` untuk integrasi Sherpa-ONNX instan.",
+        "en": "Bright, cute, and crisp delivery bundled with tokens.txt for drop-in Sherpa-ONNX mobile inference."
+      },
+      "use_cases": {
+        "id": [
+          "Integrasi TTS offline langsung di Android/iOS menggunakan Sherpa-ONNX (sudah termasuk `tokens.txt`)",
+          "Karakter maskot aplikasi, game indie, dan asisten AI ramah anak/remaja",
+          "Notifikasi suara interaktif yang ceria dan tidak membosankan"
+        ],
+        "en": [
+          "Drop-in offline Android/iOS TTS via Sherpa-ONNX (includes tokens.txt)",
+          "App mascots, indie games, and youth-friendly AI assistants",
+          "Playful interactive voice notifications"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (id) + tokens.txt (161 tokens)",
+        "piper_version": "1.3.0",
+        "dataset": "news_tts",
+        "noise_scale": 0.667,
+        "length_scale": 1.0,
+        "noise_w": 0.8,
+        "onnx_file": "zoz_imut_id.onnx (60.57 MB) + tokens.txt"
+      },
+      "config_files": [
+        "configs/zoz-imut-id-bundle/tokens.txt",
+        "configs/zoz-imut-id-bundle/zoz_imut_id.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_imut_id_bundle.zip",
+        "size_bytes": 58414455,
+        "size_mb": 55.71,
+        "sha256": "13f3db61978aadc241112758bd039dd1a2bf442d0ad93ca13aef6c4f7edcb258",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_imut_id_bundle.zip"
+      }
+    },
+    {
+      "id": "zoz-super-imut-id-v1",
+      "name": "ZOZ Super Imut ID v1 (Expressive Cute Anime-Style TTS)",
+      "category": "Neural TTS (Bahasa Indonesia)",
+      "architecture": "Piper VITS ONNX (v1.3.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "id-ID"
+      ],
+      "personality": {
+        "id": "Sangat ceria, penuh semangat, imut, dan ekspresif—berkarakter seperti AI companion bergaya anime/VTuber yang selalu antusias menyemangati pengguna.",
+        "en": "Bubbly, super cute, high-energy, and expressive—reminiscent of an anime/VTuber AI companion."
+      },
+      "tone": {
+        "id": "Nada tinggi yang manis, lincah, playful, dan penuh warna emosi (`noise_scale: 0.667`, `length_scale: 1.0`, `noise_w: 0.8`).",
+        "en": "Bright, high-pitched, sweet, and lively tone with playful inflection."
+      },
+      "use_cases": {
+        "id": [
+          "AI companion, karakter VTuber lokal, dan asisten desktop interaktif",
+          "Dubbing karakter animasi, konten kreatif TikTok/YouTube Shorts, dan gaming",
+          "Bot Discord / live-stream alert berbahasa Indonesia yang menghibur"
+        ],
+        "en": [
+          "AI companions, VTuber prototypes, and interactive desktop pets",
+          "Animation dubbing, short-form creative videos, and gaming",
+          "Entertaining Indonesian Discord bots and stream alerts"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (id_ID)",
+        "piper_version": "1.3.0",
+        "dataset": "zoz_super_imut_id",
+        "noise_scale": 0.667,
+        "length_scale": 1.0,
+        "noise_w": 0.8,
+        "onnx_file": "zoz_super_imut_id.onnx (60.57 MB)"
+      },
+      "config_files": [
+        "configs/zoz-super-imut-id-v1/zoz_super_imut_id.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_super_imut_id_model.zip",
+        "size_bytes": 58410746,
+        "size_mb": 55.7,
+        "sha256": "ecf99bc56d6052f0281e0abe371c1949a6507f7dfc019df34458f3c9530b16a3",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_super_imut_id_model.zip"
+      }
+    },
+    {
+      "id": "zoz-super-imut-id-v2",
+      "name": "ZOZ Super Imut ID v2 (Upgraded Cute Indonesian TTS)",
+      "category": "Neural TTS (Bahasa Indonesia)",
+      "architecture": "Piper VITS ONNX (v1.3.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "id-ID"
+      ],
+      "personality": {
+        "id": "Versi penyempurnaan dari Super Imut ID v1: tetap super ceria, manis, dan menggemaskan, tetapi terasa lebih natural, matang secara pelafalan, dan lebih konsisten dalam kalimat panjang.",
+        "en": "Upgraded evolution of Super Imut ID v1: equally adorable and enthusiastic, with more natural phrasing and steadier long-sentence delivery."
+      },
+      "tone": {
+        "id": "Ceria, manis, dan artikulatif dengan transisi suku kata yang lebih mulus (`dataset: zoz_super_imut_id_v2`, `noise_scale: 0.667`, `length_scale: 1.0`, `noise_w: 0.8`). Direkomendasikan sebagai versi utama karakter Super Imut ID.",
+        "en": "Sweet, bright, and articulated with smoother syllable transitions. Recommended default for the Super Imut ID persona."
+      },
+      "use_cases": {
+        "id": [
+          "Rekomendasi utama untuk AI companion & asisten virtual berkarakter imut berbahasa Indonesia",
+          "Narasi cerita ringan, dialog NPC game, dan konten hiburan anak muda",
+          "Sistem voice assistant offline ZOZ Router / desktop assistant"
+        ],
+        "en": [
+          "Primary recommended voice for cute Indonesian AI companions",
+          "Game NPC dialogue, lighthearted storytelling, and youth content",
+          "Offline ZOZ Router / desktop assistant voice synthesis"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (id_ID)",
+        "piper_version": "1.3.0",
+        "dataset": "zoz_super_imut_id_v2",
+        "noise_scale": 0.667,
+        "length_scale": 1.0,
+        "noise_w": 0.8,
+        "onnx_file": "zoz_super_imut_id_v2.onnx (60.57 MB)"
+      },
+      "config_files": [
+        "configs/zoz-super-imut-id-v2/zoz_super_imut_id_v2.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_super_imut_id_v2_model.zip",
+        "size_bytes": 58420626,
+        "size_mb": 55.71,
+        "sha256": "69c6eb2bcbbe7611d740475ed382a0d28807a04c08087982c4a83acf1fbbfe91",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_super_imut_id_v2_model.zip"
+      }
+    },
+    {
+      "id": "zoz-stanford-en",
+      "name": "ZOZ Stanford EN (Academic US English TTS)",
+      "category": "Neural TTS (English US)",
+      "architecture": "Piper VITS ONNX (v1.5.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "en-US"
+      ],
+      "personality": {
+        "id": "Intelektual, berwibawa, objektif, dan kredibel—seperti dosen universitas ternama, peneliti AI, atau pembicara kuliah akademik internasional.",
+        "en": "Intellectual, articulate, objective, and authoritative—like a university lecturer, AI researcher, or keynote academic speaker."
+      },
+      "tone": {
+        "id": "Bahasa Inggris Amerika (`en-us`) yang jernih, tenang, dan sangat stabil (`noise_scale: 0.42`, `length_scale: 1.02`, `noise_w: 0.75`), dilengkapi pemetaan `vowel_clusters` dan `phoneme_counts` untuk kejelasan istilah ilmiah.",
+        "en": "Crisp, poised American English with ultra-low variance (noise_scale 0.42, measured length_scale 1.02) tuned for technical and academic clarity."
+      },
+      "use_cases": {
+        "id": [
+          "Membacakan paper ilmiah (arXiv, jurnal), dokumentasi teknis, dan esai berbahasa Inggris",
+          "Narasi kursus online (MOOC), presentasi riset, dan video edukasi STEM",
+          "Latihan mendengarkan (listening practice) aksen akademik Amerika Serikat",
+          "Asisten riset AI berbahasa Inggris yang profesional dan fokus"
+        ],
+        "en": [
+          "Reading research papers, technical docs, and academic essays aloud",
+          "Online lecture narration, STEM tutorials, and research demos",
+          "Academic US English listening practice and research assistants"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (en-us)",
+        "piper_version": "1.5.0",
+        "dataset": "zoz_stanford_en",
+        "noise_scale": 0.42,
+        "length_scale": 1.02,
+        "noise_w": 0.75,
+        "hop_length": 256,
+        "onnx_file": "zoz_stanford_en.onnx (60.57 MB)"
+      },
+      "config_files": [
+        "configs/zoz-stanford-en/zoz_stanford_en.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_stanford_en_model.zip",
+        "size_bytes": 58348356,
+        "size_mb": 55.65,
+        "sha256": "835d449cc7c4cf17f14fdf0497562a4a835342a0b02e3fbd46892ccdcbd7b1ea",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_stanford_en_model.zip"
+      }
+    },
+    {
+      "id": "zoz-super-imut-en-v1",
+      "name": "ZOZ Super Imut EN (Model v1.0 — Cute English TTS)",
+      "category": "Neural TTS (English US)",
+      "architecture": "Piper VITS ONNX (v1.0.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "en-US"
+      ],
+      "personality": {
+        "id": "Ceria, imut, ekspresif, dan energik dalam Bahasa Inggris—versi klasik karakter Super Imut untuk dialog ringan dan hiburan lintas bahasa.",
+        "en": "Cheerful, cute, expressive, and bubbly in English—the classic Super Imut English persona for lively dialogues."
+      },
+      "tone": {
+        "id": "Bahasa Inggris AS (`en-us`) bernada manis, ringan, dan dinamis (`noise_scale: 0.667`, `length_scale: 1.0`, `noise_w: 0.8`, Piper v1.0.0 dengan 154 phoneme IDs).",
+        "en": "Sweet, buoyant US English cadence (Piper v1.0.0, 154 phoneme IDs) ideal for playful lines."
+      },
+      "use_cases": {
+        "id": [
+          "Karakter AI companion & game berbahasa Inggris dengan runtime Piper 1.0 / legacy",
+          "Konten kreatif pendek, pengisi suara maskot, dan percakapan santai",
+          "Eksperimen perbandingan kualitas suara antara build Piper 1.0 vs Piper 1.5"
+        ],
+        "en": [
+          "Playful English AI companions and games on Piper 1.0 runtimes",
+          "Mascot voices and short-form creative voice-overs",
+          "A/B voice comparison against the Piper 1.5 build"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (en-us, 154 phonemes)",
+        "piper_version": "1.0.0",
+        "dataset": "zoz_super_imut_en",
+        "noise_scale": 0.667,
+        "length_scale": 1.0,
+        "noise_w": 0.8,
+        "onnx_file": "zoz_super_imut_en.onnx (60.57 MB)"
+      },
+      "config_files": [
+        "configs/zoz-super-imut-en-v1/zoz_super_imut_en.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_super_imut_en_model.zip",
+        "size_bytes": 58426542,
+        "size_mb": 55.72,
+        "sha256": "c0781100541ff6af870c34f44496346247c223a19d550d08108a0f620e4f41aa",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_super_imut_en_model.zip"
+      }
+    },
+    {
+      "id": "zoz-super-imut-en-piper15",
+      "name": "ZOZ Super Imut EN (Piper v1.5 — Modern Packaged Cute TTS)",
+      "category": "Neural TTS (English US)",
+      "architecture": "Piper VITS ONNX (v1.5.0)",
+      "quantization": "FP32 ONNX (22,050 Hz)",
+      "languages": [
+        "en-US"
+      ],
+      "personality": {
+        "id": "Tetap ceria, manis, dan penuh semangat seperti Super Imut EN, namun dilatih & dikemas ulang untuk standar Piper v1.5 agar lebih responsif dan siap produksi modern.",
+        "en": "Same upbeat, adorable Super Imut EN personality, re-trained and packaged to modern Piper v1.5 standards."
+      },
+      "tone": {
+        "id": "Ceria & lincah (`noise_scale: 0.667`, `length_scale: 1.0`, `noise_w: 0.8`), cakupan fonem lebih luas (166 phoneme IDs + `phoneme_counts` + `hop_length: 256`) untuk pelafalan kata Inggris yang lebih akurat.",
+        "en": "Bright, lively US English with expanded 166-phoneme coverage and Piper 1.5 metadata for cleaner pronunciation."
+      },
+      "use_cases": {
+        "id": [
+          "Rekomendasi utama untuk aplikasi Piper v1.5+ yang membutuhkan suara Inggris imut & ceria",
+          "Asisten AI bilingual (dipasangkan dengan `zoz_super_imut_id_v2_model.zip`)",
+          "Voice-over konten internasional, game, dan asisten desktop modern"
+        ],
+        "en": [
+          "Recommended default for modern Piper v1.5+ cute English voice synthesis",
+          "Bilingual companion pairing alongside zoz_super_imut_id_v2",
+          "International creative content and modern voice assistants"
+        ]
+      },
+      "technical_specs": {
+        "sample_rate_hz": 22050,
+        "num_speakers": 1,
+        "phoneme_type": "espeak (en-us, 166 phonemes)",
+        "piper_version": "1.5.0",
+        "noise_scale": 0.667,
+        "length_scale": 1.0,
+        "noise_w": 0.8,
+        "hop_length": 256,
+        "onnx_file": "model.onnx (60.57 MB)"
+      },
+      "config_files": [
+        "configs/zoz-super-imut-en-piper15/model.onnx.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_super_imut_en_piper.zip",
+        "size_bytes": 58423608,
+        "size_mb": 55.72,
+        "sha256": "c62ed206393e0cb3c501e80178e2f8962b7c0d7c17b047d7e2ae8f4c3204732a",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_super_imut_en_piper.zip"
+      }
+    },
+    {
+      "id": "zoz-tts-normalizer-int8",
+      "name": "ZOZ TTS Normalizer INT8 (Seq2Seq Text-to-Spoken Preprocessor)",
+      "category": "TTS Text Normalizer (NLP Seq2Seq)",
+      "architecture": "mT5 Encoder-Decoder ONNX (MT5ForConditionalGeneration)",
+      "quantization": "Dynamic QUInt8 INT8 (Per-Channel)",
+      "languages": [
+        "id-ID",
+        "en-US"
+      ],
+      "personality": {
+        "id": "Teliti, disiplin, dan sistematis—bertindak sebagai 'editor naskah di balik layar' yang memastikan setiap angka, simbol, singkatan, mata uang, dan tanggal dibaca secara manusiawi sebelum masuk ke mesin TTS.",
+        "en": "Meticulous, disciplined, and systematic—the behind-the-scenes script editor that expands symbols, numbers, currencies, and dates into natural spoken words before TTS synthesis."
+      },
+      "tone": {
+        "id": "Netral, baku-natural, dan sesuai kaidah pelafalan lisan (contoh mengubah `Rp 150.000`, `28/12/2026`, atau `dr.` menjadi bentuk kata yang mulus diucapkan tanpa membuat suara TTS tersendat).",
+        "en": "Neutral, natural spoken-form text output tailored for clean phonetic synthesis."
+      },
+      "use_cases": {
+        "id": [
+          "Tahap pra-pemrosesan wajib sebelum mengirim teks mentah ke 10 model Piper TTS ZOZ",
+          "Normalisasi otomatis angka, mata uang, persen, satuan, tanggal, waktu, dan singkatan",
+          "Mencegah salah baca pada berita finansial, pesan WhatsApp, faktur, dan notifikasi sistem",
+          "Berjalan 100% offline di CPU/Edge berkat kuantisasi ONNX INT8"
+        ],
+        "en": [
+          "Front-end text normalization stage right before Piper TTS synthesis",
+          "Expanding numbers, currencies, dates, units, and abbreviations into spoken words",
+          "Preventing TTS mispronunciations on financial, news, and system alert texts"
+        ]
+      },
+      "technical_specs": {
+        "d_model": 512,
+        "d_ff": 1024,
+        "encoder_layers": 8,
+        "decoder_layers": 8,
+        "attention_heads": 6,
+        "vocab_size": 133747,
+        "quantization": "ONNX Runtime QUInt8 (encoder 83.8 MB, decoder 156.2 MB, decoder_with_past 153.1 MB)"
+      },
+      "config_files": [
+        "configs/zoz-tts-normalizer-int8/config.json",
+        "configs/zoz-tts-normalizer-int8/generation_config.json",
+        "configs/zoz-tts-normalizer-int8/ort_config.json",
+        "configs/zoz-tts-normalizer-int8/special_tokens_map.json",
+        "configs/zoz-tts-normalizer-int8/tokenizer_config.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_tts_normalizer_int8.zip",
+        "size_bytes": 343995217,
+        "size_mb": 328.06,
+        "sha256": "97a15211db56da7b8969c41fab0f3f173f863e17d524c564163562270ad5277e",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_tts_normalizer_int8.zip"
+      }
+    },
+    {
+      "id": "zoz-whisper-pro-v1-id-en",
+      "name": "ZOZ Whisper Pro v1 ID–EN INT8 (Indonesian-First Offline STT)",
+      "category": "Speech-to-Text (Whisper Pro ONNX INT8)",
+      "architecture": "Whisper Encoder-Decoder ONNX (12 Enc / 6 Dec Layers, d_model=768)",
+      "quantization": "Dynamic QUInt8 INT8 (16 kHz Audio)",
+      "languages": [
+        "id-ID",
+        "en-US"
+      ],
+      "personality": {
+        "id": "Pendengar yang fokus, akurat, dan berorientasi Bahasa Indonesia—dirancang sebagai notulis digital cepat yang langsung memprioritaskan percakapan Bahasa Indonesia tanpa ragu menebak bahasa.",
+        "en": "Focused, faithful Indonesian-first listener—a fast offline digital stenographer locked to Indonesian transcription by default."
+      },
+      "tone": {
+        "id": "Transkripsi literal, rapi, dan presisi (`language: indonesian`, `task: transcribe`, 80 mel bins, 16 kHz) untuk meminimalkan kesalahan deteksi bahasa pada audio pendek atau lingkungan agak bising.",
+        "en": "Literal, clean, and reliable transcription locked to Indonesian by default to avoid language-drift on short clips."
+      },
+      "use_cases": {
+        "id": [
+          "Transkripsi cepat percakapan, dikte suara, dan rapat berbahasa Indonesia secara offline",
+          "Input suara (Voice-to-Text) untuk perintah asisten lokal dan aplikasi keyboard suara",
+          "Pembuatan subtitle (SRT/VTT) video & podcast berbahasa Indonesia tanpa biaya API cloud"
+        ],
+        "en": [
+          "Offline Indonesian voice dictation and meeting transcription",
+          "Local voice command input and offline voice keyboards",
+          "Zero-API-cost Indonesian subtitle generation"
+        ]
+      },
+      "technical_specs": {
+        "d_model": 768,
+        "encoder_layers": 12,
+        "decoder_layers": 6,
+        "attention_heads": 12,
+        "sampling_rate_hz": 16000,
+        "num_mel_bins": 80,
+        "default_language": "indonesian",
+        "onnx_files": "encoder 88.45 MB + decoder 131.59 MB + decoder_with_past 124.74 MB"
+      },
+      "config_files": [
+        "configs/zoz-whisper-pro-v1-id-en/config.json",
+        "configs/zoz-whisper-pro-v1-id-en/generation_config.json",
+        "configs/zoz-whisper-pro-v1-id-en/ort_config.json",
+        "configs/zoz-whisper-pro-v1-id-en/preprocessor_config.json",
+        "configs/zoz-whisper-pro-v1-id-en/special_tokens_map.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_whisper_pro_id_en_int8.zip",
+        "size_bytes": 280976686,
+        "size_mb": 267.96,
+        "sha256": "d07a593cef4bd5b1cde8f7d0f89f97d7e3eb58fade3da9d074ccfc36c22b4603",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_whisper_pro_id_en_int8.zip"
+      }
+    },
+    {
+      "id": "zoz-whisper-pro-v2-id-en",
+      "name": "ZOZ Whisper Pro v2 ID–EN INT8 (Auto-Detect Bilingual STT)",
+      "category": "Speech-to-Text (Whisper Pro ONNX INT8)",
+      "architecture": "Whisper Encoder-Decoder ONNX (12 Enc / 6 Dec Layers, d_model=768)",
+      "quantization": "Dynamic QUInt8 INT8 (16 kHz Audio)",
+      "languages": [
+        "id-ID",
+        "en-US",
+        "multilingual"
+      ],
+      "personality": {
+        "id": "Pendengar bilingual yang cerdas, fleksibel, dan adaptif—memahami gaya bicara modern Indonesia yang sering mencampur istilah Bahasa Inggris (code-switching / 'Jaksel' & istilah teknis IT).",
+        "en": "Adaptive, sharp bilingual listener—built for natural Indonesian-English code-switching and technical vocabulary without manual language toggles."
+      },
+      "tone": {
+        "id": "Objektif, responsif, dan otomatis mendeteksi bahasa (`language: null`, bobot fine-tuning v2 terpisah dengan SpecAugment halus `mask_feature_prob: 0.04`, `mask_time_prob: 0.05`).",
+        "en": "Objective, clean auto-language detection (language: null) with refined v2 fine-tuned weights."
+      },
+      "use_cases": {
+        "id": [
+          "Transkripsi rapat teknologi, kuliah, dan podcast campuran Indonesia–Inggris",
+          "Input suara asisten AI lintas bahasa tanpa pengguna harus mengganti tombol bahasa",
+          "Pipeline penerjemahan suara real-time (dipasangkan dengan `zoz_nllb_pruned_id_en_int8.zip`)"
+        ],
+        "en": [
+          "Bilingual Indonesian-English tech meetings, lectures, and podcasts",
+          "Hands-free multilingual AI assistant input",
+          "Real-time offline speech translation pipeline paired with NLLB-200"
+        ]
+      },
+      "technical_specs": {
+        "d_model": 768,
+        "encoder_layers": 12,
+        "decoder_layers": 6,
+        "attention_heads": 12,
+        "sampling_rate_hz": 16000,
+        "num_mel_bins": 80,
+        "default_language": "auto-detect (null)",
+        "onnx_files": "encoder 88.45 MB + decoder 131.59 MB + decoder_with_past 124.74 MB"
+      },
+      "config_files": [
+        "configs/zoz-whisper-pro-v2-id-en/config.json",
+        "configs/zoz-whisper-pro-v2-id-en/generation_config.json",
+        "configs/zoz-whisper-pro-v2-id-en/ort_config.json",
+        "configs/zoz-whisper-pro-v2-id-en/preprocessor_config.json",
+        "configs/zoz-whisper-pro-v2-id-en/special_tokens_map.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_whisper_pro_v2_id_en_int8.zip",
+        "size_bytes": 280627560,
+        "size_mb": 267.63,
+        "sha256": "f01588dec2b00181bdaa7898ef101675e8b797072cc3dd2ff2c3a9012dafed8a",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_whisper_pro_v2_id_en_int8.zip"
+      }
+    },
+    {
+      "id": "zoz-whisper-pro-v2-resonant-android-full",
+      "name": "ZOZ Whisper Pro v2 + Resonant Brain Android (Full Bundle)",
+      "category": "Speech-to-Text (Android Adaptive Edge AI)",
+      "architecture": "Whisper Pro v2 ONNX INT8 + ZRBN v2 Resonant Memory (Kotlin)",
+      "quantization": "ONNX QUInt8 + FP16 Resonant Memory (14,534 Fragments)",
+      "languages": [
+        "id-ID",
+        "en-US"
+      ],
+      "personality": {
+        "id": "Pendengar personal yang terus belajar dan mengingat cara bicara pemiliknya—bukan sekadar STT statis, melainkan 'otak pendengaran adaptif' di HP Android yang belajar seketika dari koreksi pengguna tanpa GPU maupun cloud.",
+        "en": "A self-adapting personal listener on Android—combines Whisper Pro v2 with Resonant Memory that learns on-device from user transcript corrections with zero GPU or cloud retraining."
+      },
+      "tone": {
+        "id": "Presisi personal & makin akurat seiring pemakaian: menggunakan *Full-Field Resonance Logit Boosting* (`applyResonantBoost`, `14.534` fragmen memori awal, `gateScale: 3.804`, `minSim: 0.55`) dan pembelajaran instan `learnFromSurprise()` langsung ke penyimpanan lokal HP.",
+        "en": "Personalized high-accuracy transcription boosted in real time via Full-Field Resonance over 14,534 preloaded fragments plus continual on-device learning (`learnFromSurprise`)."
+      },
+      "use_cases": {
+        "id": [
+          "Paket lengkap siap pakai (all-in-one) untuk aplikasi Android STT offline (`com.zoz.z21router.stt`)",
+          "Mengenali nama orang, istilah lokal/daerah, jargon khusus, dan aksen unik pengguna setelah 1 kali koreksi",
+          "Integrasi langsung melalui `ZozResonantBrain.kt` & `INTEGRATION_GUIDE.txt` (juga tersedia di folder `android/` repo ini)"
+        ],
+        "en": [
+          "All-in-one offline Android STT deployment bundle (`com.zoz.z21router.stt`)",
+          "One-shot personalization for custom names, local terms, jargon, and speaker accents",
+          "Drop-in Kotlin integration via `android/ZozResonantBrain.kt`"
+        ]
+      },
+      "technical_specs": {
+        "base_model": "Whisper Pro v2 INT8 (identical ONNX weights)",
+        "resonant_format": "ZRBN v2 (8.27 MB binary)",
+        "audio_dim": 768,
+        "key_dim": 64,
+        "vocab_size": 52000,
+        "preloaded_fragments": 14534,
+        "min_similarity": 0.55,
+        "temperature": 0.05,
+        "gate_scale": 3.804,
+        "includes": "Full Whisper v2 ONNX + resonant_brain_v2.bin + ZozResonantBrain.kt + INTEGRATION_GUIDE.txt"
+      },
+      "config_files": [
+        "configs/zoz-whisper-pro-v2-resonant-android-full/INTEGRATION_GUIDE.txt",
+        "configs/zoz-whisper-pro-v2-resonant-android-full/config.json",
+        "configs/zoz-whisper-pro-v2-resonant-android-full/generation_config.json",
+        "configs/zoz-whisper-pro-v2-resonant-android-full/ort_config.json",
+        "configs/zoz-whisper-pro-v2-resonant-android-full/preprocessor_config.json",
+        "configs/zoz-whisper-pro-v2-resonant-android-full/special_tokens_map.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_whisper_pro_v2_resonant_android_full.zip",
+        "size_bytes": 288576386,
+        "size_mb": 275.21,
+        "sha256": "de6befe627aff09f9fa643a02a593a4e43e7db77ee44ac2c95b5708027d4a5d5",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_whisper_pro_v2_resonant_android_full.zip"
+      }
+    },
+    {
+      "id": "zoz-whisper-pro-v2-resonant-brain-addon",
+      "name": "ZOZ Resonant Brain v2 Compact Add-On (Android Lightweight)",
+      "category": "Speech-to-Text (Android Adaptive Edge AI)",
+      "architecture": "ZRBN v2 Resonant Memory Module + Kotlin Engine",
+      "quantization": "FP16 Resonant Memory (1,389 Fragments, 6.10 MB ZIP)",
+      "languages": [
+        "id-ID",
+        "en-US"
+      ],
+      "personality": {
+        "id": "Versi ringan & hemat RAM dari Resonant Brain—cocok untuk pengembang yang sudah mengunduh `zoz_whisper_pro_v2_id_en_int8.zip` dan hanya ingin menambahkan modul memori adaptif berukuran mini.",
+        "en": "Lightweight, low-RAM add-on edition of Resonant Brain for developers who already have Whisper Pro v2 ONNX and want a compact 6 MB adaptive memory module."
+      },
+      "tone": {
+        "id": "Cepat, ringan, dan hemat komputasi (1.389 fragmen memori dasar, `gateScale: 3.526`, `minSim: 0.55`) sehingga latensi boost per token sangat rendah bahkan di HP Android kelas entry-level. *(Catatan: untuk kode Kotlin terbaru, gunakan `android/ZozResonantBrain.kt` di repositori ini.)*",
+        "en": "Ultra-fast, minimal-overhead logit boosting (1,389 base fragments, gateScale 3.526) suited for entry-level Android devices."
+      },
+      "use_cases": {
+        "id": [
+          "Tambahan (add-on) hemat kuota bagi pengguna yang sudah memiliki file ONNX Whisper Pro v2",
+          "Perangkat Android dengan RAM/penyimpanan sangat terbatas yang membutuhkan inferensi super ringan",
+          "Basis eksperimen memori resonan kustom mulai dari profil fragmen yang ramping"
+        ],
+        "en": [
+          "Bandwidth-saving add-on if you already downloaded Whisper Pro v2 ONNX",
+          "Entry-level Android phones needing minimal memory footprint",
+          "Lean starting checkpoint for custom resonant memory experiments"
+        ]
+      },
+      "technical_specs": {
+        "resonant_format": "ZRBN v2 (6.62 MB binary)",
+        "audio_dim": 768,
+        "key_dim": 64,
+        "vocab_size": 52000,
+        "preloaded_fragments": 1389,
+        "min_similarity": 0.55,
+        "temperature": 0.05,
+        "gate_scale": 3.526,
+        "includes": "resonant_brain_v2.bin + ZozResonantBrain.kt"
+      },
+      "config_files": [
+        "android/ZozResonantBrain.kt"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_whisper_pro_v2_resonant_brain_addon.zip",
+        "size_bytes": 6397876,
+        "size_mb": 6.1,
+        "sha256": "58e059ce35b12a124f7d1d2d4824becfe1e95bfaa1a74a6276fa0cbd8e19f83b",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_whisper_pro_v2_resonant_brain_addon.zip"
+      }
+    },
+    {
+      "id": "zoz-nllb-optimal-id-en-int8",
+      "name": "ZOZ NLLB-200 Optimal ID ↔ EN INT8 (Full-Vocab Translator)",
+      "category": "Neural Machine Translation (NLLB-200 INT8)",
+      "architecture": "M2M100 / NLLB-200 Encoder-Decoder ONNX (12+12 Layers, d_model=1024)",
+      "quantization": "Dynamic QUInt8 INT8 (Full 256,206 Vocab)",
+      "languages": [
+        "id-ID",
+        "en-US",
+        "200+ NLLB tokens"
+      ],
+      "personality": {
+        "id": "Penerjemah profesional yang kaya kosakata, cermat menjaga nuansa makna, dan tetap mempertahankan kosakata multibahasa lengkap (256.206 token)—ideal untuk dokumen penting yang menuntut kualitas terjemahan maksimal.",
+        "en": "Scholarly, high-fidelity translator preserving the full 256k multilingual vocabulary—built for maximum translation accuracy on nuanced or domain-rich documents."
+      },
+      "tone": {
+        "id": "Baku, luwes, akurat secara kontekstual, dan mampu menangani istilah serapan/multibahasa tanpa kehilangan detail (Encoder 399.8 MB + Decoder 700.4 MB + KV-Cache Decoder 676.1 MB).",
+        "en": "Accurate, fluent, context-preserving tone capable of handling loanwords and multi-domain terminology."
+      },
+      "use_cases": {
+        "id": [
+          "Terjemahan dokumen resmi, jurnal ilmiah, artikel panjang, dan dokumentasi teknis ID ↔ EN secara 100% offline",
+          "Server terjemahan privat lokal (intranet sekolah, kampus, atau perusahaan) tanpa mengirim data sensitif ke cloud",
+          "Rekomendasi utama untuk PC/laptop/server dengan RAM memadai yang mengutamakan kualitas terjemahan tertinggi"
+        ],
+        "en": [
+          "Maximum-quality offline ID ↔ EN translation for papers, reports, and technical docs",
+          "Private on-premise translation servers with zero cloud leakage",
+          "Best choice for desktops/servers prioritizing fidelity over footprint"
+        ]
+      },
+      "technical_specs": {
+        "d_model": 1024,
+        "encoder_layers": 12,
+        "decoder_layers": 12,
+        "attention_heads": 16,
+        "ffn_dim": 4096,
+        "vocab_size": 256206,
+        "max_position_embeddings": 1024,
+        "language_codes": "eng_Latn ↔ ind_Latn (+200 NLLB tokens retained)"
+      },
+      "config_files": [
+        "configs/zoz-nllb-optimal-id-en-int8/config.json",
+        "configs/zoz-nllb-optimal-id-en-int8/generation_config.json",
+        "configs/zoz-nllb-optimal-id-en-int8/ort_config.json",
+        "configs/zoz-nllb-optimal-id-en-int8/special_tokens_map.json",
+        "configs/zoz-nllb-optimal-id-en-int8/tokenizer_config.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_nllb_optimal_id_en_int8.zip",
+        "size_bytes": 1582242094,
+        "size_mb": 1508.94,
+        "sha256": "3a61e971263613b0f21143931949286271dac1a00d4703a60fd82c46263d839f",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_nllb_optimal_id_en_int8.zip"
+      }
+    },
+    {
+      "id": "zoz-nllb-pruned-id-en-int8",
+      "name": "ZOZ NLLB-200 Pruned ID ↔ EN INT8 (Fast Lightweight Translator)",
+      "category": "Neural Machine Translation (NLLB-200 INT8)",
+      "architecture": "M2M100 / NLLB-200 Vocab-Pruned ONNX (12+12 Layers, d_model=1024)",
+      "quantization": "Dynamic QUInt8 INT8 (Pruned 136,126 Vocab — ~31% Smaller)",
+      "languages": [
+        "id-ID",
+        "en-US"
+      ],
+      "personality": {
+        "id": "Penerjemah spesialis Indonesia–Inggris yang gesit, efisien, dan langsung ke inti—memangkas token bahasa lain yang tidak terpakai sehingga jauh lebih ringan (~473 MB lebih hemat) dan cepat merespons.",
+        "en": "Agile, lean ID ↔ EN specialist translator—prunes unused non-target language tokens to cut ~31% size and accelerate decoding speed."
+      },
+      "tone": {
+        "id": "Natural, ringkas, responsif, dan terfokus khusus pada pasangan bahasa `eng_Latn` ↔ `ind_Latn` (`vocab_size: 136.126`, hemat memori embedding & softmax).",
+        "en": "Crisp, fast, natural translation laser-focused on `eng_Latn` ↔ `ind_Latn`."
+      },
+      "use_cases": {
+        "id": [
+          "Terjemahan offline real-time di laptop spesifikasi menengah, mini-PC, atau perangkat mobile/edge high-end",
+          "Penerjemahan chat, subtitle film/video, dan transkrip Whisper Pro secara cepat",
+          "Alternatif hemat ruang penyimpanan (~1.01 GB ZIP vs ~1.47 GB) dengan arsitektur Transformer 12+12 layer yang tetap utuh"
+        ],
+        "en": [
+          "Fast real-time offline translation on mid-range laptops and edge devices",
+          "Instant chat, subtitle, and Whisper transcript translation",
+          "Space-saving (~31% smaller) alternative retaining full 12+12 Transformer depth"
+        ]
+      },
+      "technical_specs": {
+        "d_model": 1024,
+        "encoder_layers": 12,
+        "decoder_layers": 12,
+        "attention_heads": 16,
+        "ffn_dim": 4096,
+        "vocab_size": 136126,
+        "language_codes": "eng_Latn ↔ ind_Latn (dedicated pruned vocab)"
+      },
+      "config_files": [
+        "configs/zoz-nllb-pruned-id-en-int8/config.json",
+        "configs/zoz-nllb-pruned-id-en-int8/generation_config.json",
+        "configs/zoz-nllb-pruned-id-en-int8/ort_config.json",
+        "configs/zoz-nllb-pruned-id-en-int8/special_tokens_map.json",
+        "configs/zoz-nllb-pruned-id-en-int8/tokenizer_config.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_nllb_pruned_id_en_int8.zip",
+        "size_bytes": 1086198478,
+        "size_mb": 1035.88,
+        "sha256": "8298bd73bba432e699fbeef162390b92ab21048fa864f4a1075cc676c474af1f",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_nllb_pruned_id_en_int8.zip"
+      }
+    },
+    {
+      "id": "zoz-screen-vlm-int8",
+      "name": "ZOZ Screen VLM INT8 (Offline GUI Vision & Agentic Tool-Calling Model)",
+      "category": "Vision-Language Model (Multimodal GUI Agent)",
+      "architecture": "Qwen2-VL Family Split ONNX (Vision Projector + Decoder + FP16 Embeds)",
+      "quantization": "INT8 ONNX + FP16 Token Embeddings (131k Context)",
+      "languages": [
+        "id-ID",
+        "en-US"
+      ],
+      "personality": {
+        "id": "Pengamat layar yang tajam, analitis, dan berorientasi aksi—mampu 'melihat' tampilan antarmuka aplikasi/desktop, mengenali elemen tombol dan koordinat kotak (`<|box_start|>`), serta merencanakan eksekusi fungsi otomatis (`<tool_call>`).",
+        "en": "Sharp, observant, action-oriented GUI agent—reads screen layouts, locates UI elements with spatial grounding tokens, and emits structured JSON tool calls."
+      },
+      "tone": {
+        "id": "Teknis, terstruktur, dan siap-mesin (ChatML `<|im_start|>...<|im_end|>`, mendukung pemanggilan fungsi terstruktur via tag XML `<tool_call>{\"name\": ..., \"arguments\": ...}</tool_call>`).",
+        "en": "Structured, precise, tool-ready assistant output (ChatML format with native `<tool_call>` XML/JSON function-calling protocol)."
+      },
+      "use_cases": {
+        "id": [
+          "Otomatisasi antarmuka (GUI Agent) di desktop maupun Android untuk membaca layar dan menekan elemen UI",
+          "Asisten layar offline: menjelaskan isi tangkapan layar, membaca teks (OCR kontekstual), dan menganalisis error UI",
+          "Agentic workflow lokal dengan tool-calling JSON terstruktur tanpa mengirim screenshot pribadi ke server cloud",
+          "Aksesibilitas visual untuk mendeskripsikan tampilan layar secara privat di perangkat"
+        ],
+        "en": [
+          "Offline desktop/Android GUI automation and element grounding",
+          "Private screen reading, contextual OCR, and UI troubleshooting",
+          "Local agentic function-calling workflows without uploading private screenshots to the cloud"
+        ]
+      },
+      "technical_specs": {
+        "tokenizer_class": "Qwen2Tokenizer (model_max_length: 131,072)",
+        "special_vision_tokens": "<|vision_start|>, <|vision_end|>, <|box_start|>, <|box_end|>, <|object_ref_start|>, <|quad_start|>",
+        "tool_calling": "Native XML <tool_call> JSON format (see configs/zoz-screen-vlm-int8/chat_template.jinja)",
+        "components": "screen_vision_projector_int8.onnx (89.56 MB) + screen_decoder_int8.onnx (472.89 MB) + embed_tokens_fp16.npy (259.66 MB)"
+      },
+      "config_files": [
+        "configs/zoz-screen-vlm-int8/chat_template.jinja",
+        "configs/zoz-screen-vlm-int8/special_tokens_map.json",
+        "configs/zoz-screen-vlm-int8/tokenizer_config.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_screen_vlm_int8.zip",
+        "size_bytes": 601915227,
+        "size_mb": 574.03,
+        "sha256": "8f256289176b7ee7a397125b3337632f7cf0a9e1083c3531125beffb4db566b5",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_screen_vlm_int8.zip"
+      }
+    },
+    {
+      "id": "zoz-e5-small-id-en-int8",
+      "name": "ZOZ E5-Small ID–EN INT8 (Fast Multilingual Semantic Embedder)",
+      "category": "Semantic Embedding & Retrieval (ONNX INT8)",
+      "architecture": "BERT / Multilingual-E5-Small ONNX (12 Layers, 384-dim, Mean Pooling + L2 Norm)",
+      "quantization": "Dynamic QUInt8 INT8 (86.18 MB ZIP / 112.85 MB ONNX)",
+      "languages": [
+        "id-ID",
+        "en-US",
+        "multilingual"
+      ],
+      "personality": {
+        "id": "Pustakawan dan pemeta makna super cepat—tidak berbicara dengan kata-kata, melainkan menerjemahkan kalimat Indonesia maupun Inggris menjadi vektor makna 384-dimensi yang presisi secara semantik.",
+        "en": "Ultra-fast semantic librarian and meaning mapper—converts Indonesian and English sentences into compact 384-dimensional L2-normalized meaning vectors."
+      },
+      "tone": {
+        "id": "Matematis, objektif, konsisten, dan super responsif (latensi milidetik di CPU, mendukung pencarian lintas bahasa ID ↔ EN karena berbagi ruang vektor semantik yang sama).",
+        "en": "Mathematical, deterministic, millisecond-fast CPU vector encoding with shared cross-lingual ID–EN semantic geometry."
+      },
+      "use_cases": {
+        "id": [
+          "Pencarian semantik (Semantic Search) & sistem RAG lokal untuk dokumen Bahasa Indonesia dan Inggris",
+          "Klasifikasi teks cepat, deteksi konten/iklan on-device (seperti mesin rekomendasi lokal ZOZ AdShield E5)",
+          "Pencocokan kemiripan dokumen, deduplikasi teks, dan pengelompokan topik (clustering)",
+          "Reranking / memori jangka panjang untuk asisten AI lokal di HP, browser, maupun desktop"
+        ],
+        "en": [
+          "Local RAG and cross-lingual Indonesian-English semantic search",
+          "On-device text classification and content/ad filtering (e.g., ZOZ AdShield E5)",
+          "Document similarity, deduplication, clustering, and local AI long-term memory"
+        ]
+      },
+      "technical_specs": {
+        "architecture": "BertModel + XLMRobertaTokenizer (vocab 250,037)",
+        "hidden_size_dim": 384,
+        "num_hidden_layers": 12,
+        "num_attention_heads": 12,
+        "max_length": 512,
+        "pooling": "mean + L2 Normalize (cosine similarity ready)",
+        "onnx_file": "model_quantized.onnx (112.85 MB)"
+      },
+      "config_files": [
+        "configs/zoz-e5-small-id-en-int8/1_Pooling/config.json",
+        "configs/zoz-e5-small-id-en-int8/config.json",
+        "configs/zoz-e5-small-id-en-int8/modules.json",
+        "configs/zoz-e5-small-id-en-int8/ort_config.json",
+        "configs/zoz-e5-small-id-en-int8/sentence_bert_config.json",
+        "configs/zoz-e5-small-id-en-int8/special_tokens_map.json",
+        "configs/zoz-e5-small-id-en-int8/tokenizer_config.json"
+      ],
+      "release": {
+        "tag": "v1.0.0",
+        "asset_name": "zoz_e5_small_id_en_int8.zip",
+        "size_bytes": 90371179,
+        "size_mb": 86.18,
+        "sha256": "950fd669d362ff4097dcba6de6f284758cea177bef27a462321e59ced2288cbd",
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_e5_small_id_en_int8.zip"
+      }
+    }
+  ]
+}

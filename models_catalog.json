@@ -7,7 +7,7 @@
   "total_size_gb": 4.79,
   "models": [
     {
-      "id": "tts-andre-id",
+      "id": "tts_andre_id_by_zozi_atul_azimi",
       "name": "ZOZ Andre ID (Male Neural TTS)",
       "category": "Neural TTS (Bahasa Indonesia)",
       "architecture": "Piper VITS ONNX (v1.5.0)",
@@ -48,19 +48,19 @@
         "onnx_file": "model.onnx (60.57 MB)"
       },
       "config_files": [
-        "configs/tts-andre-id/model.onnx.json"
+        "configs/tts_andre_id_by_zozi_atul_azimi/model.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "tts-andre.zip",
+        "asset_name": "tts_andre_id_by_zozi_atul_azimi.zip",
         "size_bytes": 58403475,
         "size_mb": 55.7,
         "sha256": "4c97379b4361433650089f60426520a13a95dcdb46cbc2a254ed2646f6456301",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/tts-andre.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/tts_andre_id_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-abigail-id-v1",
+      "id": "abigail_id_v1_tts_by_zozi_atul_azimi",
       "name": "ZOZ Abigail ID v1 (Female Conversational TTS)",
       "category": "Neural TTS (Bahasa Indonesia)",
       "architecture": "Piper VITS ONNX (v1.3.0)",
@@ -101,19 +101,19 @@
         "onnx_file": "zoz_abigail_id.onnx (60.57 MB)"
       },
       "config_files": [
-        "configs/zoz-abigail-id-v1/zoz_abigail_id.onnx.json"
+        "configs/abigail_id_v1_tts_by_zozi_atul_azimi/zoz_abigail_id.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_abigail_id_model.zip",
+        "asset_name": "abigail_id_v1_tts_by_zozi_atul_azimi.zip",
         "size_bytes": 58416742,
         "size_mb": 55.71,
         "sha256": "cb8fcdb0f2a18ee591e0b85162420bbe96d35ba988c5cb413ebd95dc475e21f0",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_abigail_id_model.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/abigail_id_v1_tts_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-abigail-id-v3",
+      "id": "abigail_id_v3_tts_by_zozi_atul_azimi",
       "name": "ZOZ Abigail ID v3 (Refined Storytelling TTS)",
       "category": "Neural TTS (Bahasa Indonesia)",
       "architecture": "Piper VITS ONNX (v1.3.0)",
@@ -154,19 +154,19 @@
         "onnx_file": "zoz_abigail_id.onnx (60.57 MB)"
       },
       "config_files": [
-        "configs/zoz-abigail-id-v3/zoz_abigail_id.onnx.json"
+        "configs/abigail_id_v3_tts_by_zozi_atul_azimi/zoz_abigail_id.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_abigail_id_v3_model.zip",
+        "asset_name": "abigail_id_v3_tts_by_zozi_atul_azimi.zip",
         "size_bytes": 58416635,
         "size_mb": 55.71,
         "sha256": "0f7ff2d5cd392ec8168eda7b371a5b0963d8427af11b5f0cc74068b7f1da16ee",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_abigail_id_v3_model.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/abigail_id_v3_tts_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-dea-id",
+      "id": "dea_id_tts_by_zozi_atul_azimi",
       "name": "ZOZ Dea ID (Calm & Ultra-Clear Female TTS)",
       "category": "Neural TTS (Bahasa Indonesia)",
       "architecture": "Piper VITS ONNX (v1.3.0)",
@@ -207,19 +207,19 @@
         "onnx_file": "zoz_dea_id.onnx (60.57 MB)"
       },
       "config_files": [
-        "configs/zoz-dea-id/zoz_dea_id.onnx.json"
+        "configs/dea_id_tts_by_zozi_atul_azimi/zoz_dea_id.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_dea_id_model.zip",
+        "asset_name": "dea_id_tts_by_zozi_atul_azimi.zip",
         "size_bytes": 58410374,
         "size_mb": 55.7,
         "sha256": "6acb4e416ef9d889d41c646cd684dad8609db5736dd2c6b58a9a6020dbb70c33",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_dea_id_model.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/dea_id_tts_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-imut-id-bundle",
+      "id": "imut_id_bundle_tts_by_zozi_atul_azimi",
       "name": "ZOZ Imut ID Bundle (Sherpa-ONNX Ready Playful TTS)",
       "category": "Neural TTS (Bahasa Indonesia)",
       "architecture": "Piper VITS ONNX + Sherpa-ONNX Tokens (v1.3.0)",
@@ -259,20 +259,20 @@
         "onnx_file": "zoz_imut_id.onnx (60.57 MB) + tokens.txt"
       },
       "config_files": [
-        "configs/zoz-imut-id-bundle/tokens.txt",
-        "configs/zoz-imut-id-bundle/zoz_imut_id.onnx.json"
+        "configs/imut_id_bundle_tts_by_zozi_atul_azimi/tokens.txt",
+        "configs/imut_id_bundle_tts_by_zozi_atul_azimi/zoz_imut_id.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_imut_id_bundle.zip",
+        "asset_name": "imut_id_bundle_tts_by_zozi_atul_azimi.zip",
         "size_bytes": 58414455,
         "size_mb": 55.71,
         "sha256": "13f3db61978aadc241112758bd039dd1a2bf442d0ad93ca13aef6c4f7edcb258",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_imut_id_bundle.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/imut_id_bundle_tts_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-super-imut-id-v1",
+      "id": "super_imut_id_v1_tts_by_zozi_atul_azimi",
       "name": "ZOZ Super Imut ID v1 (Expressive Cute Anime-Style TTS)",
       "category": "Neural TTS (Bahasa Indonesia)",
       "architecture": "Piper VITS ONNX (v1.3.0)",
@@ -312,19 +312,19 @@
         "onnx_file": "zoz_super_imut_id.onnx (60.57 MB)"
       },
       "config_files": [
-        "configs/zoz-super-imut-id-v1/zoz_super_imut_id.onnx.json"
+        "configs/super_imut_id_v1_tts_by_zozi_atul_azimi/zoz_super_imut_id.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_super_imut_id_model.zip",
+        "asset_name": "super_imut_id_v1_tts_by_zozi_atul_azimi.zip",
         "size_bytes": 58410746,
         "size_mb": 55.7,
         "sha256": "ecf99bc56d6052f0281e0abe371c1949a6507f7dfc019df34458f3c9530b16a3",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_super_imut_id_model.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/super_imut_id_v1_tts_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-super-imut-id-v2",
+      "id": "super_imut_id_v2_tts_by_zozi_atul_azimi",
       "name": "ZOZ Super Imut ID v2 (Upgraded Cute Indonesian TTS)",
       "category": "Neural TTS (Bahasa Indonesia)",
       "architecture": "Piper VITS ONNX (v1.3.0)",
@@ -364,19 +364,19 @@
         "onnx_file": "zoz_super_imut_id_v2.onnx (60.57 MB)"
       },
       "config_files": [
-        "configs/zoz-super-imut-id-v2/zoz_super_imut_id_v2.onnx.json"
+        "configs/super_imut_id_v2_tts_by_zozi_atul_azimi/zoz_super_imut_id_v2.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_super_imut_id_v2_model.zip",
+        "asset_name": "super_imut_id_v2_tts_by_zozi_atul_azimi.zip",
         "size_bytes": 58420626,
         "size_mb": 55.71,
         "sha256": "69c6eb2bcbbe7611d740475ed382a0d28807a04c08087982c4a83acf1fbbfe91",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_super_imut_id_v2_model.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/super_imut_id_v2_tts_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-stanford-en",
+      "id": "stanford_en_tts_by_zozi_atul_azimi",
       "name": "ZOZ Stanford EN (Academic US English TTS)",
       "category": "Neural TTS (English US)",
       "architecture": "Piper VITS ONNX (v1.5.0)",
@@ -418,19 +418,19 @@
         "onnx_file": "zoz_stanford_en.onnx (60.57 MB)"
       },
       "config_files": [
-        "configs/zoz-stanford-en/zoz_stanford_en.onnx.json"
+        "configs/stanford_en_tts_by_zozi_atul_azimi/zoz_stanford_en.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_stanford_en_model.zip",
+        "asset_name": "stanford_en_tts_by_zozi_atul_azimi.zip",
         "size_bytes": 58348356,
         "size_mb": 55.65,
         "sha256": "835d449cc7c4cf17f14fdf0497562a4a835342a0b02e3fbd46892ccdcbd7b1ea",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_stanford_en_model.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/stanford_en_tts_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-super-imut-en-v1",
+      "id": "super_imut_en_v1_tts_by_zozi_atul_azimi",
       "name": "ZOZ Super Imut EN (Model v1.0 — Cute English TTS)",
       "category": "Neural TTS (English US)",
       "architecture": "Piper VITS ONNX (v1.0.0)",
@@ -470,19 +470,19 @@
         "onnx_file": "zoz_super_imut_en.onnx (60.57 MB)"
       },
       "config_files": [
-        "configs/zoz-super-imut-en-v1/zoz_super_imut_en.onnx.json"
+        "configs/super_imut_en_v1_tts_by_zozi_atul_azimi/zoz_super_imut_en.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_super_imut_en_model.zip",
+        "asset_name": "super_imut_en_v1_tts_by_zozi_atul_azimi.zip",
         "size_bytes": 58426542,
         "size_mb": 55.72,
         "sha256": "c0781100541ff6af870c34f44496346247c223a19d550d08108a0f620e4f41aa",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_super_imut_en_model.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/super_imut_en_v1_tts_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-super-imut-en-piper15",
+      "id": "super_imut_en_piper15_tts_by_zozi_atul_azimi",
       "name": "ZOZ Super Imut EN (Piper v1.5 — Modern Packaged Cute TTS)",
       "category": "Neural TTS (English US)",
       "architecture": "Piper VITS ONNX (v1.5.0)",
@@ -501,7 +501,7 @@
       "use_cases": {
         "id": [
           "Rekomendasi utama untuk aplikasi Piper v1.5+ yang membutuhkan suara Inggris imut & ceria",
-          "Asisten AI bilingual (dipasangkan dengan `zoz_super_imut_id_v2_model.zip`)",
+          "Asisten AI bilingual (dipasangkan dengan `super_imut_id_v2_tts_by_zozi_atul_azimi.zip`)",
           "Voice-over konten internasional, game, dan asisten desktop modern"
         ],
         "en": [
@@ -522,19 +522,19 @@
         "onnx_file": "model.onnx (60.57 MB)"
       },
       "config_files": [
-        "configs/zoz-super-imut-en-piper15/model.onnx.json"
+        "configs/super_imut_en_piper15_tts_by_zozi_atul_azimi/model.onnx.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_super_imut_en_piper.zip",
+        "asset_name": "super_imut_en_piper15_tts_by_zozi_atul_azimi.zip",
         "size_bytes": 58423608,
         "size_mb": 55.72,
         "sha256": "c62ed206393e0cb3c501e80178e2f8962b7c0d7c17b047d7e2ae8f4c3204732a",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_super_imut_en_piper.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/super_imut_en_piper15_tts_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-tts-normalizer-int8",
+      "id": "tts_normalizer_int8_by_zozi_atul_azimi",
       "name": "ZOZ TTS Normalizer INT8 (Seq2Seq Text-to-Spoken Preprocessor)",
       "category": "TTS Text Normalizer (NLP Seq2Seq)",
       "architecture": "mT5 Encoder-Decoder ONNX (MT5ForConditionalGeneration)",
@@ -574,23 +574,23 @@
         "quantization": "ONNX Runtime QUInt8 (encoder 83.8 MB, decoder 156.2 MB, decoder_with_past 153.1 MB)"
       },
       "config_files": [
-        "configs/zoz-tts-normalizer-int8/config.json",
-        "configs/zoz-tts-normalizer-int8/generation_config.json",
-        "configs/zoz-tts-normalizer-int8/ort_config.json",
-        "configs/zoz-tts-normalizer-int8/special_tokens_map.json",
-        "configs/zoz-tts-normalizer-int8/tokenizer_config.json"
+        "configs/tts_normalizer_int8_by_zozi_atul_azimi/config.json",
+        "configs/tts_normalizer_int8_by_zozi_atul_azimi/generation_config.json",
+        "configs/tts_normalizer_int8_by_zozi_atul_azimi/ort_config.json",
+        "configs/tts_normalizer_int8_by_zozi_atul_azimi/special_tokens_map.json",
+        "configs/tts_normalizer_int8_by_zozi_atul_azimi/tokenizer_config.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_tts_normalizer_int8.zip",
+        "asset_name": "tts_normalizer_int8_by_zozi_atul_azimi.zip",
         "size_bytes": 343995217,
         "size_mb": 328.06,
         "sha256": "97a15211db56da7b8969c41fab0f3f173f863e17d524c564163562270ad5277e",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_tts_normalizer_int8.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/tts_normalizer_int8_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-whisper-pro-v1-id-en",
+      "id": "whisper_pro_v1_id_en_int8_by_zozi_atul_azimi",
       "name": "ZOZ Whisper Pro v1 ID–EN INT8 (Indonesian-First Offline STT)",
       "category": "Speech-to-Text (Whisper Pro ONNX INT8)",
       "architecture": "Whisper Encoder-Decoder ONNX (12 Enc / 6 Dec Layers, d_model=768)",
@@ -630,23 +630,23 @@
         "onnx_files": "encoder 88.45 MB + decoder 131.59 MB + decoder_with_past 124.74 MB"
       },
       "config_files": [
-        "configs/zoz-whisper-pro-v1-id-en/config.json",
-        "configs/zoz-whisper-pro-v1-id-en/generation_config.json",
-        "configs/zoz-whisper-pro-v1-id-en/ort_config.json",
-        "configs/zoz-whisper-pro-v1-id-en/preprocessor_config.json",
-        "configs/zoz-whisper-pro-v1-id-en/special_tokens_map.json"
+        "configs/whisper_pro_v1_id_en_int8_by_zozi_atul_azimi/config.json",
+        "configs/whisper_pro_v1_id_en_int8_by_zozi_atul_azimi/generation_config.json",
+        "configs/whisper_pro_v1_id_en_int8_by_zozi_atul_azimi/ort_config.json",
+        "configs/whisper_pro_v1_id_en_int8_by_zozi_atul_azimi/preprocessor_config.json",
+        "configs/whisper_pro_v1_id_en_int8_by_zozi_atul_azimi/special_tokens_map.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_whisper_pro_id_en_int8.zip",
+        "asset_name": "whisper_pro_v1_id_en_int8_by_zozi_atul_azimi.zip",
         "size_bytes": 280976686,
         "size_mb": 267.96,
         "sha256": "d07a593cef4bd5b1cde8f7d0f89f97d7e3eb58fade3da9d074ccfc36c22b4603",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_whisper_pro_id_en_int8.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/whisper_pro_v1_id_en_int8_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-whisper-pro-v2-id-en",
+      "id": "whisper_pro_v2_id_en_int8_by_zozi_atul_azimi",
       "name": "ZOZ Whisper Pro v2 ID–EN INT8 (Auto-Detect Bilingual STT)",
       "category": "Speech-to-Text (Whisper Pro ONNX INT8)",
       "architecture": "Whisper Encoder-Decoder ONNX (12 Enc / 6 Dec Layers, d_model=768)",
@@ -668,7 +668,7 @@
         "id": [
           "Transkripsi rapat teknologi, kuliah, dan podcast campuran Indonesia–Inggris",
           "Input suara asisten AI lintas bahasa tanpa pengguna harus mengganti tombol bahasa",
-          "Pipeline penerjemahan suara real-time (dipasangkan dengan `zoz_nllb_pruned_id_en_int8.zip`)"
+          "Pipeline penerjemahan suara real-time (dipasangkan dengan `nllb_pruned_id_en_int8_by_zozi_atul_azimi.zip`)"
         ],
         "en": [
           "Bilingual Indonesian-English tech meetings, lectures, and podcasts",
@@ -687,23 +687,23 @@
         "onnx_files": "encoder 88.45 MB + decoder 131.59 MB + decoder_with_past 124.74 MB"
       },
       "config_files": [
-        "configs/zoz-whisper-pro-v2-id-en/config.json",
-        "configs/zoz-whisper-pro-v2-id-en/generation_config.json",
-        "configs/zoz-whisper-pro-v2-id-en/ort_config.json",
-        "configs/zoz-whisper-pro-v2-id-en/preprocessor_config.json",
-        "configs/zoz-whisper-pro-v2-id-en/special_tokens_map.json"
+        "configs/whisper_pro_v2_id_en_int8_by_zozi_atul_azimi/config.json",
+        "configs/whisper_pro_v2_id_en_int8_by_zozi_atul_azimi/generation_config.json",
+        "configs/whisper_pro_v2_id_en_int8_by_zozi_atul_azimi/ort_config.json",
+        "configs/whisper_pro_v2_id_en_int8_by_zozi_atul_azimi/preprocessor_config.json",
+        "configs/whisper_pro_v2_id_en_int8_by_zozi_atul_azimi/special_tokens_map.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_whisper_pro_v2_id_en_int8.zip",
+        "asset_name": "whisper_pro_v2_id_en_int8_by_zozi_atul_azimi.zip",
         "size_bytes": 280627560,
         "size_mb": 267.63,
         "sha256": "f01588dec2b00181bdaa7898ef101675e8b797072cc3dd2ff2c3a9012dafed8a",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_whisper_pro_v2_id_en_int8.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/whisper_pro_v2_id_en_int8_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-whisper-pro-v2-resonant-android-full",
+      "id": "whisper_pro_v2_resonant_android_full_by_zozi_atul_azimi",
       "name": "ZOZ Whisper Pro v2 + Resonant Brain Android (Full Bundle)",
       "category": "Speech-to-Text (Android Adaptive Edge AI)",
       "architecture": "Whisper Pro v2 ONNX INT8 + ZRBN v2 Resonant Memory (Kotlin)",
@@ -745,24 +745,24 @@
         "includes": "Full Whisper v2 ONNX + resonant_brain_v2.bin + ZozResonantBrain.kt + INTEGRATION_GUIDE.txt"
       },
       "config_files": [
-        "configs/zoz-whisper-pro-v2-resonant-android-full/INTEGRATION_GUIDE.txt",
-        "configs/zoz-whisper-pro-v2-resonant-android-full/config.json",
-        "configs/zoz-whisper-pro-v2-resonant-android-full/generation_config.json",
-        "configs/zoz-whisper-pro-v2-resonant-android-full/ort_config.json",
-        "configs/zoz-whisper-pro-v2-resonant-android-full/preprocessor_config.json",
-        "configs/zoz-whisper-pro-v2-resonant-android-full/special_tokens_map.json"
+        "configs/whisper_pro_v2_resonant_android_full_by_zozi_atul_azimi/INTEGRATION_GUIDE.txt",
+        "configs/whisper_pro_v2_resonant_android_full_by_zozi_atul_azimi/config.json",
+        "configs/whisper_pro_v2_resonant_android_full_by_zozi_atul_azimi/generation_config.json",
+        "configs/whisper_pro_v2_resonant_android_full_by_zozi_atul_azimi/ort_config.json",
+        "configs/whisper_pro_v2_resonant_android_full_by_zozi_atul_azimi/preprocessor_config.json",
+        "configs/whisper_pro_v2_resonant_android_full_by_zozi_atul_azimi/special_tokens_map.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_whisper_pro_v2_resonant_android_full.zip",
+        "asset_name": "whisper_pro_v2_resonant_android_full_by_zozi_atul_azimi.zip",
         "size_bytes": 288576386,
         "size_mb": 275.21,
         "sha256": "de6befe627aff09f9fa643a02a593a4e43e7db77ee44ac2c95b5708027d4a5d5",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_whisper_pro_v2_resonant_android_full.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/whisper_pro_v2_resonant_android_full_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-whisper-pro-v2-resonant-brain-addon",
+      "id": "whisper_pro_v2_resonant_brain_addon_by_zozi_atul_azimi",
       "name": "ZOZ Resonant Brain v2 Compact Add-On (Android Lightweight)",
       "category": "Speech-to-Text (Android Adaptive Edge AI)",
       "architecture": "ZRBN v2 Resonant Memory Module + Kotlin Engine",
@@ -772,7 +772,7 @@
         "en-US"
       ],
       "personality": {
-        "id": "Versi ringan & hemat RAM dari Resonant Brain—cocok untuk pengembang yang sudah mengunduh `zoz_whisper_pro_v2_id_en_int8.zip` dan hanya ingin menambahkan modul memori adaptif berukuran mini.",
+        "id": "Versi ringan & hemat RAM dari Resonant Brain—cocok untuk pengembang yang sudah mengunduh `whisper_pro_v2_id_en_int8_by_zozi_atul_azimi.zip` dan hanya ingin menambahkan modul memori adaptif berukuran mini.",
         "en": "Lightweight, low-RAM add-on edition of Resonant Brain for developers who already have Whisper Pro v2 ONNX and want a compact 6 MB adaptive memory module."
       },
       "tone": {
@@ -807,15 +807,15 @@
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_whisper_pro_v2_resonant_brain_addon.zip",
+        "asset_name": "whisper_pro_v2_resonant_brain_addon_by_zozi_atul_azimi.zip",
         "size_bytes": 6397876,
         "size_mb": 6.1,
         "sha256": "58e059ce35b12a124f7d1d2d4824becfe1e95bfaa1a74a6276fa0cbd8e19f83b",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_whisper_pro_v2_resonant_brain_addon.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/whisper_pro_v2_resonant_brain_addon_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-nllb-optimal-id-en-int8",
+      "id": "nllb_optimal_id_en_int8_by_zozi_atul_azimi",
       "name": "ZOZ NLLB-200 Optimal ID ↔ EN INT8 (Full-Vocab Translator)",
       "category": "Neural Machine Translation (NLLB-200 INT8)",
       "architecture": "M2M100 / NLLB-200 Encoder-Decoder ONNX (12+12 Layers, d_model=1024)",
@@ -856,23 +856,23 @@
         "language_codes": "eng_Latn ↔ ind_Latn (+200 NLLB tokens retained)"
       },
       "config_files": [
-        "configs/zoz-nllb-optimal-id-en-int8/config.json",
-        "configs/zoz-nllb-optimal-id-en-int8/generation_config.json",
-        "configs/zoz-nllb-optimal-id-en-int8/ort_config.json",
-        "configs/zoz-nllb-optimal-id-en-int8/special_tokens_map.json",
-        "configs/zoz-nllb-optimal-id-en-int8/tokenizer_config.json"
+        "configs/nllb_optimal_id_en_int8_by_zozi_atul_azimi/config.json",
+        "configs/nllb_optimal_id_en_int8_by_zozi_atul_azimi/generation_config.json",
+        "configs/nllb_optimal_id_en_int8_by_zozi_atul_azimi/ort_config.json",
+        "configs/nllb_optimal_id_en_int8_by_zozi_atul_azimi/special_tokens_map.json",
+        "configs/nllb_optimal_id_en_int8_by_zozi_atul_azimi/tokenizer_config.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_nllb_optimal_id_en_int8.zip",
+        "asset_name": "nllb_optimal_id_en_int8_by_zozi_atul_azimi.zip",
         "size_bytes": 1582242094,
         "size_mb": 1508.94,
         "sha256": "3a61e971263613b0f21143931949286271dac1a00d4703a60fd82c46263d839f",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_nllb_optimal_id_en_int8.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/nllb_optimal_id_en_int8_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-nllb-pruned-id-en-int8",
+      "id": "nllb_pruned_id_en_int8_by_zozi_atul_azimi",
       "name": "ZOZ NLLB-200 Pruned ID ↔ EN INT8 (Fast Lightweight Translator)",
       "category": "Neural Machine Translation (NLLB-200 INT8)",
       "architecture": "M2M100 / NLLB-200 Vocab-Pruned ONNX (12+12 Layers, d_model=1024)",
@@ -911,23 +911,23 @@
         "language_codes": "eng_Latn ↔ ind_Latn (dedicated pruned vocab)"
       },
       "config_files": [
-        "configs/zoz-nllb-pruned-id-en-int8/config.json",
-        "configs/zoz-nllb-pruned-id-en-int8/generation_config.json",
-        "configs/zoz-nllb-pruned-id-en-int8/ort_config.json",
-        "configs/zoz-nllb-pruned-id-en-int8/special_tokens_map.json",
-        "configs/zoz-nllb-pruned-id-en-int8/tokenizer_config.json"
+        "configs/nllb_pruned_id_en_int8_by_zozi_atul_azimi/config.json",
+        "configs/nllb_pruned_id_en_int8_by_zozi_atul_azimi/generation_config.json",
+        "configs/nllb_pruned_id_en_int8_by_zozi_atul_azimi/ort_config.json",
+        "configs/nllb_pruned_id_en_int8_by_zozi_atul_azimi/special_tokens_map.json",
+        "configs/nllb_pruned_id_en_int8_by_zozi_atul_azimi/tokenizer_config.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_nllb_pruned_id_en_int8.zip",
+        "asset_name": "nllb_pruned_id_en_int8_by_zozi_atul_azimi.zip",
         "size_bytes": 1086198478,
         "size_mb": 1035.88,
         "sha256": "8298bd73bba432e699fbeef162390b92ab21048fa864f4a1075cc676c474af1f",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_nllb_pruned_id_en_int8.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/nllb_pruned_id_en_int8_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-screen-vlm-int8",
+      "id": "screen_vlm_int8_by_zozi_atul_azimi",
       "name": "ZOZ Screen VLM INT8 (Offline GUI Vision & Agentic Tool-Calling Model)",
       "category": "Vision-Language Model (Multimodal GUI Agent)",
       "architecture": "Qwen2-VL Family Split ONNX (Vision Projector + Decoder + FP16 Embeds)",
@@ -960,25 +960,25 @@
       "technical_specs": {
         "tokenizer_class": "Qwen2Tokenizer (model_max_length: 131,072)",
         "special_vision_tokens": "<|vision_start|>, <|vision_end|>, <|box_start|>, <|box_end|>, <|object_ref_start|>, <|quad_start|>",
-        "tool_calling": "Native XML <tool_call> JSON format (see configs/zoz-screen-vlm-int8/chat_template.jinja)",
+        "tool_calling": "Native XML <tool_call> JSON format (see configs/screen_vlm_int8_by_zozi_atul_azimi/chat_template.jinja)",
         "components": "screen_vision_projector_int8.onnx (89.56 MB) + screen_decoder_int8.onnx (472.89 MB) + embed_tokens_fp16.npy (259.66 MB)"
       },
       "config_files": [
-        "configs/zoz-screen-vlm-int8/chat_template.jinja",
-        "configs/zoz-screen-vlm-int8/special_tokens_map.json",
-        "configs/zoz-screen-vlm-int8/tokenizer_config.json"
+        "configs/screen_vlm_int8_by_zozi_atul_azimi/chat_template.jinja",
+        "configs/screen_vlm_int8_by_zozi_atul_azimi/special_tokens_map.json",
+        "configs/screen_vlm_int8_by_zozi_atul_azimi/tokenizer_config.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_screen_vlm_int8.zip",
+        "asset_name": "screen_vlm_int8_by_zozi_atul_azimi.zip",
         "size_bytes": 601915227,
         "size_mb": 574.03,
         "sha256": "8f256289176b7ee7a397125b3337632f7cf0a9e1083c3531125beffb4db566b5",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_screen_vlm_int8.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/screen_vlm_int8_by_zozi_atul_azimi.zip"
       }
     },
     {
-      "id": "zoz-e5-small-id-en-int8",
+      "id": "e5_small_id_en_int8_by_zozi_atul_azimi",
       "name": "ZOZ E5-Small ID–EN INT8 (Fast Multilingual Semantic Embedder)",
       "category": "Semantic Embedding & Retrieval (ONNX INT8)",
       "architecture": "BERT / Multilingual-E5-Small ONNX (12 Layers, 384-dim, Mean Pooling + L2 Norm)",
@@ -1019,21 +1019,21 @@
         "onnx_file": "model_quantized.onnx (112.85 MB)"
       },
       "config_files": [
-        "configs/zoz-e5-small-id-en-int8/1_Pooling/config.json",
-        "configs/zoz-e5-small-id-en-int8/config.json",
-        "configs/zoz-e5-small-id-en-int8/modules.json",
-        "configs/zoz-e5-small-id-en-int8/ort_config.json",
-        "configs/zoz-e5-small-id-en-int8/sentence_bert_config.json",
-        "configs/zoz-e5-small-id-en-int8/special_tokens_map.json",
-        "configs/zoz-e5-small-id-en-int8/tokenizer_config.json"
+        "configs/e5_small_id_en_int8_by_zozi_atul_azimi/1_Pooling/config.json",
+        "configs/e5_small_id_en_int8_by_zozi_atul_azimi/config.json",
+        "configs/e5_small_id_en_int8_by_zozi_atul_azimi/modules.json",
+        "configs/e5_small_id_en_int8_by_zozi_atul_azimi/ort_config.json",
+        "configs/e5_small_id_en_int8_by_zozi_atul_azimi/sentence_bert_config.json",
+        "configs/e5_small_id_en_int8_by_zozi_atul_azimi/special_tokens_map.json",
+        "configs/e5_small_id_en_int8_by_zozi_atul_azimi/tokenizer_config.json"
       ],
       "release": {
         "tag": "v1.0.0",
-        "asset_name": "zoz_e5_small_id_en_int8.zip",
+        "asset_name": "e5_small_id_en_int8_by_zozi_atul_azimi.zip",
         "size_bytes": 90371179,
         "size_mb": 86.18,
         "sha256": "950fd669d362ff4097dcba6de6f284758cea177bef27a462321e59ced2288cbd",
-        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/zoz_e5_small_id_en_int8.zip"
+        "download_url": "https://github.com/Zozi0999/ai-fine-tuned-by-zozi-atul-azimi/releases/download/v1.0.0/e5_small_id_en_int8_by_zozi_atul_azimi.zip"
       }
     }
   ]
